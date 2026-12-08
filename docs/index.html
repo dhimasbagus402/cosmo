@@ -381,6 +381,7 @@ kbd { font: 600 12px/1 var(--font); padding: 2px 6px; vertical-align: 1px; borde
 .download p { color: var(--muted); margin: 0 auto 30px; max-width: 34em; }
 @media (max-width: 640px) { .download { padding: 48px 20px; } }
 .linux-head { margin-top: 80px; }
+.linux-guide { margin-top: 20px; }
 .cmd { max-width: 40em; margin: 24px auto 0; text-align: center; color: var(--muted); font-size: 15px; }
 .cmd code { display: block; margin-top: 10px; padding: 12px 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); color: var(--text); font: 14px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; text-align: left; overflow-x: auto; white-space: nowrap; user-select: all; }
 
@@ -873,6 +874,9 @@ footer nav a:hover { color: var(--text); }
         <div class="card reveal"><span class="n">3</span><h3>Bring your settings</h3><p>Open Cosmo from the app grid and sign in with the Google account and sync password you use on Windows.</p></div>
       </div>
       <div class="cmd reveal">Or in a terminal:<code>wget -qO- https://apt.cosmos.web.id/setup.sh | sudo sh</code></div>
+      <div class="cta linux-guide reveal">
+        <a class="btn btn-ghost" href="https://apt.cosmos.web.id/"><span>Full Ubuntu guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg></a>
+      </div>
 
       <div class="download reveal" id="download">
         <img class="icon" src="img/icon.png" alt="" width="96" height="96" loading="lazy">
@@ -972,7 +976,7 @@ footer nav a:hover { color: var(--text); }
         </details>
         <details>
           <summary>What's different on Ubuntu?</summary>
-          <p>Most of Cosmo is the same, and settings, clipboard history, tasks and sticky notes sync between the two. GNOME on Wayland doesn't let apps count a game's frames, so there's no Game page; taskbar tweaks, the firewall and Equalizer APO are Windows-only; and text shortcuts can't watch what you type in other apps yet. Your data is kept in <code>~/.local/share/cosmo</code>.</p>
+          <p>Most of Cosmo is the same, and settings, clipboard history, tasks and sticky notes sync between the two. GNOME on Wayland doesn't let apps count a game's frames, so there's no Game page; and taskbar tweaks, the firewall and Equalizer APO are Windows-only. Your data is kept in <code>~/.local/share/cosmo</code>.</p>
         </details>
       </div>
     </div>

@@ -380,6 +380,9 @@ kbd { font: 600 12px/1 var(--font); padding: 2px 6px; vertical-align: 1px; borde
 .download h2 { margin-bottom: 10px; }
 .download p { color: var(--muted); margin: 0 auto 30px; max-width: 34em; }
 @media (max-width: 640px) { .download { padding: 48px 20px; } }
+.linux-head { margin-top: 80px; }
+.cmd { max-width: 40em; margin: 24px auto 0; text-align: center; color: var(--muted); font-size: 15px; }
+.cmd code { display: block; margin-top: 10px; padding: 12px 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); color: var(--text); font: 14px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; text-align: left; overflow-x: auto; white-space: nowrap; user-select: all; }
 
 /* Support */
 .donate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 860px; margin: 0 auto; }
@@ -437,6 +440,7 @@ footer nav a:hover { color: var(--text); }
       <a href="#features">Features</a>
       <a href="#themes">Themes</a>
       <a href="#install">Install</a>
+      <a href="#linux">Linux</a>
       <a href="#support">Support</a>
       <a href="#faq">FAQ</a>
       <a href="https://github.com/dhimasbagus402/cosmo">GitHub</a>
@@ -461,12 +465,13 @@ footer nav a:hover { color: var(--text); }
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
         <span>Download for Windows</span>
       </a>
+      <a class="btn btn-ghost" href="#linux"><span>Get it for Ubuntu</span></a>
       <a class="btn btn-ghost" href="https://github.com/dhimasbagus402/cosmo">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.46-1.1-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
         <span>View on GitHub</span>
       </a>
     </div>
-    <p class="meta rise" style="--d:250">Free for Windows 10 &amp; 11 · about 4.2 MB · installs without admin rights</p>
+    <p class="meta rise" style="--d:250">Free for Windows 10 &amp; 11 (about 5.5 MB, no admin rights needed) and Ubuntu 26.04</p>
 
     <div class="desk-wrap rise" style="--d:330">
       <div class="desk" id="desk" role="img" aria-label="Cosmo on a desktop, opening into its pages">
@@ -858,14 +863,29 @@ footer nav a:hover { color: var(--text); }
         <div class="card reveal"><span class="n">3</span><h3>Hover the island</h3><p>It appears at the top of your screen. Right-click it for the menu; drag it to move it.</p></div>
       </div>
 
+      <div class="section-head linux-head reveal" id="linux">
+        <h2>On Ubuntu</h2>
+        <p>For Ubuntu 26.04 with GNOME on Wayland (64-bit).</p>
+      </div>
+      <div class="steps">
+        <div class="card reveal"><span class="n">1</span><h3>Install</h3><p>Get <b>cosmo.deb</b> and double-click it in Files. It also adds Cosmo's repository, so updates come with Ubuntu's own.</p></div>
+        <div class="card reveal"><span class="n">2</span><h3>Log out and back in</h3><p>GNOME loads Cosmo's island and dock when you sign in again.</p></div>
+        <div class="card reveal"><span class="n">3</span><h3>Bring your settings</h3><p>Open Cosmo from the app grid and sign in with the Google account and sync password you use on Windows.</p></div>
+      </div>
+      <div class="cmd reveal">Or in a terminal:<code>wget -qO- https://apt.cosmos.web.id/setup.sh | sudo sh</code></div>
+
       <div class="download reveal" id="download">
         <img class="icon" src="img/icon.png" alt="" width="96" height="96" loading="lazy">
         <h2>Get Cosmo</h2>
-        <p>Free for Windows 10 and 11 (64-bit). Remove it any time from Settings › Apps.</p>
+        <p>Free for Windows 10 and 11 and Ubuntu 26.04 (64-bit). Remove it any time from Settings › Apps, or with <b>sudo apt remove cosmo</b>.</p>
         <div class="cta">
           <a class="btn btn-primary" href="https://github.com/dhimasbagus402/cosmo/releases/latest/download/Cosmo-Setup.exe">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            <span>Download Cosmo-Setup.exe</span>
+            <span>Windows: Cosmo-Setup.exe</span>
+          </a>
+          <a class="btn btn-primary" href="https://apt.cosmos.web.id/cosmo.deb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            <span>Ubuntu: cosmo.deb</span>
           </a>
           <a class="btn btn-ghost" href="https://github.com/dhimasbagus402/cosmo/releases"><span>All releases</span></a>
         </div>
@@ -948,7 +968,11 @@ footer nav a:hover { color: var(--text); }
         </details>
         <details>
           <summary>How do I update?</summary>
-          <p>Cosmo looks for a new version every hour. When there is one, the island says so and Settings › Features shows <b>Update</b>: one click downloads it, installs it and starts the new Cosmo, with your settings kept. You can also run a newer <b>Cosmo-Setup.exe</b> over the old one.</p>
+          <p>Cosmo looks for a new version every hour. When there is one, the island says so and Settings › Features shows <b>Update</b>: one click downloads it, installs it and starts the new Cosmo, with your settings kept. You can also run a newer <b>Cosmo-Setup.exe</b> over the old one. On Ubuntu, Cosmo updates with the rest of the system, through Software Updater or <b>sudo apt upgrade</b>.</p>
+        </details>
+        <details>
+          <summary>What's different on Ubuntu?</summary>
+          <p>Most of Cosmo is the same, and settings, clipboard history, tasks and sticky notes sync between the two. GNOME on Wayland doesn't let apps count a game's frames, so there's no Game page; taskbar tweaks, the firewall and Equalizer APO are Windows-only; and text shortcuts can't watch what you type in other apps yet. Your data is kept in <code>~/.local/share/cosmo</code>.</p>
         </details>
       </div>
     </div>
@@ -958,7 +982,7 @@ footer nav a:hover { color: var(--text); }
 <footer>
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/favicon.png" alt="" width="22" height="22">Cosmo</a>
-    <span>Made with Rust for Windows · Lyrics by <a href="https://lrclib.net">LRCLIB</a> and NetEase</span>
+    <span>Made with Rust for Windows and Ubuntu · Lyrics by <a href="https://lrclib.net">LRCLIB</a> and NetEase</span>
     <nav aria-label="Site"><a href="privacy/">Privacy</a><a href="https://github.com/dhimasbagus402/cosmo">GitHub</a></nav>
   </div>
 </footer>

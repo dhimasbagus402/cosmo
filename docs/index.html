@@ -749,10 +749,11 @@ footer nav a:hover { color: var(--text); }
         <div class="tool reveal">
           <span class="tag">Workspaces</span>
           <h3>Your windows, set out again in one click.</h3>
-          <p>Save what's open on a screen as a workspace. Open it later and each app starts again in its place, maximized or not: a browser with its tabs, File Explorer in its folder, an app with the file it had open. Windows already open are left as they are.</p>
+          <p>Save what's open on a screen as a workspace. Open it later and each app starts again in its place, maximized or not: a browser with its tabs, File Explorer in its folder, an app with the file it had open. Your other windows are left as they are.</p>
           <ul class="ticks">
             <li>Keep up to 200, each saved from one screen, on the island's Workspaces page</li>
             <li>Browser tabs come back in the profile they were in, with the Cosmo Connect extension in Chrome, Edge or Firefox</li>
+            <li>Tabs you already have open aren't opened again, nor is Discord when it's on another channel</li>
             <li>Signed in, your workspaces follow you to another PC, Windows or Ubuntu; apps that PC doesn't have are skipped</li>
           </ul>
         </div>
@@ -762,6 +763,7 @@ footer nav a:hover { color: var(--text); }
           <p>A small extension for Chrome, Edge and Firefox. It tells Cosmo what YouTube plays next and which tabs are open, and sends that only to Cosmo on your PC. Private windows are left out.</p>
           <ul class="ticks">
             <li>The player's Queue shows what YouTube or YouTube Music plays next in a tab; double-click a video to play it there</li>
+            <li>YouTube's videos fade into each other too, with the crossfade you set in the player. This takes Cosmo Connect 0.4.8 or newer, which Chrome and Edge get with Cosmo</li>
             <li>Workspaces keep each browser window's tabs and open them again in the profile they were in</li>
             <li>Firefox: <a href="https://addons.mozilla.org/firefox/addon/cosmo-connect/">install it from Firefox Add-ons</a>, and Firefox keeps it up to date</li>
             <li>Chrome or Edge: it comes with Cosmo. In the player, Settings › Library › Cosmo Connect shows the steps</li>
@@ -791,8 +793,9 @@ footer nav a:hover { color: var(--text); }
           <p>A window of its own for the songs on your PC and free, Creative Commons music from <a href="https://www.jamendo.com">Jamendo</a>. <span class="keys"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd></span> opens it.</p>
           <ul class="ticks">
             <li>Albums, artists, favorites, playlists and a queue you can reorder</li>
-            <li>Lyrics, a 10-band equalizer, bass boost, crossfade, speed and a sleep timer</li>
-            <li>An add-on puts the equalizer on every app's sound</li>
+            <li>Crossfade when a song ends or you skip it, leaving out the silence in between. With Match beats, songs with a steady beat change over on the beat</li>
+            <li>Lyrics, a 10-band equalizer, bass boost, speed and a sleep timer</li>
+            <li>The equalizer can work on every app's sound too: with an add-on on Windows, built in on Ubuntu</li>
             <li>Picks up where you left off; favorites and playlists follow you to another PC</li>
             <li>With the Cosmo Connect extension in Chrome, Edge or Firefox (<a href="https://addons.mozilla.org/firefox/addon/cosmo-connect/">from Firefox Add-ons</a>), the queue shows what YouTube or YouTube Music plays next, and a double-click plays it there</li>
           </ul>
@@ -864,7 +867,7 @@ footer nav a:hover { color: var(--text); }
         <p>Native Rust, drawn pixel by pixel. No browser engine inside.</p>
       </div>
       <div class="stats">
-        <div class="stat reveal" style="--d:0"><b><span class="count" data-to="24" data-prefix="~">~24</span><em>MB</em></b><span>of memory while running, as Task Manager shows it for Cosmo 0.7.52</span></div>
+        <div class="stat reveal" style="--d:0"><b><span class="count" data-to="30" data-prefix="~">~30</span><em>MB</em></b><span>of memory while running, as Task Manager shows it for Cosmo 0.7.54</span></div>
         <div class="stat reveal" style="--d:100"><b><span class="count" data-to="5.7" data-decimals="1">5.7</span><em>MB</em></b><span>installer: Cosmo, one small helper and its browser extension</span></div>
         <div class="stat reveal" style="--d:200"><b>0</b><span>frames sent to the screen while nothing on it changes: it waits for the song, the clock or your mouse</span></div>
       </div>
@@ -986,11 +989,11 @@ footer nav a:hover { color: var(--text); }
         </details>
         <details>
           <summary>Who can see a capture I share?</summary>
-          <p>Anyone with its link, until you take it down: open Captures › Links and press the ×. Cosmo's sharing server keeps 10 GB of shared captures in all; when it's full, the oldest are deleted to make room. Links are random, so they can't be guessed.</p>
+          <p>Anyone with its link, until you take it down: open Captures › Links and press the ×. Cosmo's sharing server keeps 17 GB of shared captures in all; when it's full, the oldest are deleted to make room. Links are random, so they can't be guessed.</p>
         </details>
         <details>
           <summary>Is translation free?</summary>
-          <p>Yes, with a daily limit shared by everyone; if it's reached, translation rests until the next day. Windows' own text reading only knows the languages installed for it, so for Japanese, Chinese or Korean on screen, turn on <b>Accurate text reading</b> in Settings › Features.</p>
+          <p>Yes, with a daily limit shared by everyone; if it's reached, translation rests until the next day. Windows' own text reading only knows the languages installed for it, so for Japanese or Chinese on screen, turn on <b>Accurate text reading</b> in Settings › Features. On Ubuntu it reads Korean too; on Windows, Cosmo reads Korean only when it's your first language there.</p>
         </details>
         <details>
           <summary>How do I update?</summary>
@@ -998,7 +1001,7 @@ footer nav a:hover { color: var(--text); }
         </details>
         <details>
           <summary>What's different on Ubuntu?</summary>
-          <p>Most of Cosmo is the same, and settings, clipboard history, tasks and sticky notes sync between the two. GNOME on Wayland doesn't let apps count a game's frames, so there's no Game page; and taskbar tweaks, the firewall and Equalizer APO are Windows-only. Your data is kept in <code>~/.local/share/cosmo</code>.</p>
+          <p>Most of Cosmo is the same, and settings, clipboard history, tasks, sticky notes and workspaces sync between the two. The equalizer for every app needs no add-on there. GNOME on Wayland doesn't let apps count a game's frames, so there's no Game page, and the taskbar tweaks and the firewall are Windows-only. Your data is kept in <code>~/.local/share/cosmo</code>.</p>
         </details>
       </div>
     </div>
